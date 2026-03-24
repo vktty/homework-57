@@ -5,8 +5,7 @@
     "main": "dist/index.js",
     "scripts": {
         "build": "tsc",
-        "get": "node dist/requests/getRequest.js",
-        "post": "node dist/requests/postRequest.js"
+        "start": "node dist/requests/request.js"
     },
     "keywords": [],
     "author": "",
